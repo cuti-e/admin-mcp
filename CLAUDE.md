@@ -62,7 +62,6 @@ E2E tests live in `test/e2e/` and run against the real Cuti-E API. They require 
 |----------|---------|-------------|
 | `ci.yml` | PR to main | Lint + test |
 | `release-please.yml` | Push to main | Automated releases |
-| `auto-merge.yml` | PR to main | Auto-merge after CI + Copilot review |
 
 ## Git Workflow
 
